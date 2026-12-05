@@ -1,0 +1,160 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP's Realtors | Real Estate Consultant</title>
+<meta name="description" content="MP's Realtors, real estate consultant. Discover exceptional properties, prime locations and a better way to find your next home.">
+<meta property="og:title" content="MP's Realtors | Real Estate Consultant">
+<meta property="og:description" content="Find your perfect property with MP's Realtors.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://github.com/aman221294/photos/blob/main/HERO.png?raw=true">
+<meta name="theme-color" content="#171746">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=DM+Serif+Display&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="MP's Realtors, home"><img data-img="logo" alt="MP's Realtors, Real Estate Consultant" width="1080" height="1080"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu"></i></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#home" class="active">Home</a><a href="#properties">Properties</a><a href="#about">About</a><a href="#testimonials">Testimonials</a><a href="#blog">Blog</a>
+      <a class="btn btn-sm" href="#properties">Browse Properties <i data-lucide="arrow-right"></i></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <img class="hero-img" data-img="hero" alt="Modern luxury villa with an infinity pool and landscaped garden at sunset" width="2752" height="1536" fetchpriority="high">
+    <div class="wrap hero-copy">
+      <p class="pill"><i data-lucide="star"></i> Real Estate Consultant</p>
+      <h1>Find Your Perfect <em>Property</em></h1>
+      <p class="lead">Discover exceptional properties, prime locations and a better way to find your next home.</p>
+      <div class="actions">
+        <a class="btn" href="#properties">Explore Properties <i data-lucide="arrow-right"></i></a>
+        <button class="play" id="tourBtn"><span><i data-lucide="play"></i></span> Watch Tour</button>
+      </div>
+    </div>
+  </section>
+
+  <form class="search wrap" id="searchForm" aria-label="Search properties">
+    <label><i data-lucide="map-pin"></i><span>Location<select name="location" id="fLocation"><option value="">Any location</option></select></span></label>
+    <label><i data-lucide="house"></i><span>Property Type<select name="type" id="fType"><option value="">Any type</option></select></span></label>
+    <label><i data-lucide="tag"></i><span>Price Range<select name="price" id="fPrice"><option value="">Any price</option></select></span></label>
+    <button class="btn" type="submit"><i data-lucide="search"></i> Search</button>
+  </form>
+
+  <section class="about wrap reveal" id="about">
+    <div class="about-photo"><img data-img="about" alt="Double-height living room with garden-facing glass walls" width="2400" height="1792" loading="lazy"></div>
+    <div class="about-copy">
+      <p class="pill"><i data-lucide="circle-dot"></i> About MP's Realtors</p>
+      <h2>More Than Just Real Estate</h2>
+      <p>At MP's Realtors, we believe finding the right property is about more than just buying a house. It's about finding the right place for your future. We are committed to helping our clients navigate their property journey with confidence and personalized attention.</p>
+      <button class="btn" data-modal="about">Learn More <i data-lucide="arrow-right"></i></button>
+    </div>
+    <ul class="features">
+      <li><span><i data-lucide="house"></i></span><div><h3>Trusted Real Estate Consultancy</h3><p>Advice shaped around your goals.</p></div></li>
+      <li><span><i data-lucide="shield-check"></i></span><div><h3>Professional Property Guidance</h3><p>Clear help at each step.</p></div></li>
+      <li><span><i data-lucide="headphones"></i></span><div><h3>Dedicated Client Support</h3><p>Personal attention to your questions.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="listings wrap reveal" id="properties">
+    <div class="head">
+      <div><p class="pill"><i data-lucide="circle-dot"></i> Our Properties</p><h2>Featured Properties</h2><p>Explore our handpicked selection of properties.</p></div>
+      <div class="arrows"><button id="prev" aria-label="Previous property"><i data-lucide="arrow-left"></i></button><button id="next" aria-label="Next property"><i data-lucide="arrow-right"></i></button></div>
+    </div>
+    <p class="status" id="resultStatus" role="status"></p>
+    <div class="track" id="cards" tabindex="0" aria-label="Property list"></div>
+    <p class="note" id="listingNote">Sample listings shown for layout. Details and prices are not real offers.</p>
+  </section>
+
+  <section class="reviews reveal" id="testimonials">
+    <div class="wrap reviews-in">
+      <div class="reviews-head"><p class="pill"><i data-lucide="circle-dot"></i> Testimonials</p><h2>What Our Clients Say</h2><p id="reviewNote">Sample reviews, to be replaced with genuine client feedback.</p>
+        <button class="btn" data-modal="enquiry">Share Your Experience <i data-lucide="arrow-right"></i></button></div>
+      <div class="track" id="reviews" tabindex="0" aria-label="Client reviews"></div>
+    </div>
+  </section>
+
+  <section class="blog wrap reveal" id="blog">
+    <p class="pill"><i data-lucide="circle-dot"></i> Blog</p>
+    <h2>Property Notes</h2>
+    <div class="posts" id="posts"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap cols">
+    <div>
+      <a class="logo logo-card" href="#home" aria-label="MP's Realtors, home"><img data-img="logo" alt="MP's Realtors, Real Estate Consultant" width="1080" height="1080" loading="lazy"></a>
+      <p class="tagline">REAL ESTATE CONSULTANT</p>
+      <div class="social" id="social"></div>
+    </div>
+    <nav aria-label="Quick links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#properties">Properties</a><a href="#about">About</a><a href="#testimonials">Testimonials</a><a href="#blog">Blog</a></nav>
+    <nav aria-label="Property types"><h3>Property Types</h3>
+      <a href="#properties" data-group="residential">Residential Properties</a><a href="#properties" data-group="commercial">Commercial Properties</a><a href="#properties" data-group="Apartment">Apartments</a><a href="#properties" data-group="Villa">Villas</a><a href="#properties" data-group="House">Houses</a></nav>
+    <div>
+      <h3>Contact</h3>
+      <ul class="contact"><li><i data-lucide="phone"></i><span id="cPhone"></span></li><li><i data-lucide="mail"></i><span id="cEmail"></span></li><li><i data-lucide="map-pin"></i><span id="cAddress"></span></li></ul>
+      <h3>Subscribe to Our Newsletter</h3>
+      <form class="news" id="newsForm"><label class="sr" for="newsEmail">Email address</label><input id="newsEmail" name="email" type="email" placeholder="Your email address" required autocomplete="email"><button aria-label="Subscribe"><i data-lucide="arrow-right"></i></button></form>
+      <p class="form-msg" id="newsMsg" role="status"></p>
+    </div>
+  </div>
+  <div class="wrap legal"><p>© <span id="year">2026</span> MP's Realtors. All rights reserved.</p><div><button data-modal="privacy">Privacy Policy</button><button data-modal="terms">Terms and Conditions</button></div></div>
+</footer>
+
+<dialog id="modal" aria-labelledby="modalTitle">
+  <button class="close" id="closeModal" aria-label="Close"><i data-lucide="x"></i></button>
+  <div id="modalBody"></div>
+</dialog>
+
+<!-- EDIT YOUR CONTENT HERE (plain JSON: keep the quotes and commas) -->
+<script type="application/json" id="site-data">
+{
+  "imageSource": "optimized",
+  "contact": { "phone": "", "email": "", "address": "" },
+  "social": { "instagram": "", "facebook": "", "youtube": "", "linkedin": "" },
+  "endpoints": { "enquiry": "", "newsletter": "" },
+  "tourVideo": "",
+  "images": {
+    "logo": "https://github.com/aman221294/photos/blob/main/mpslogo.png",
+    "hero": "https://github.com/aman221294/photos/blob/main/HERO.png",
+    "about": "https://github.com/aman221294/photos/blob/main/ABOUT.png",
+    "property-1": "https://github.com/aman221294/photos/blob/main/FEATURED%20PROPERTY%20IMAGE%201.png",
+    "property-2": "https://github.com/aman221294/photos/blob/main/FEATURED%20PROPERTY%20IMAGE%202.png",
+    "property-3": "https://github.com/aman221294/photos/blob/main/FEATURED%20PROPERTY%20IMAGE%203.png",
+    "profile-1": "https://github.com/aman221294/photos/blob/main/Profile%201.png",
+    "profile-2": "https://github.com/aman221294/photos/blob/main/Profile%202.png",
+    "profile-3": "https://github.com/aman221294/photos/blob/main/Profile%203.png"
+  },
+  "properties": [
+    { "sample": true, "title": "Modern Luxury Villa", "location": "Gurugram", "type": "Villa", "group": "residential", "status": "Sale", "beds": 4, "baths": 4, "area": "3,800 sq ft", "price": 45000000, "image": "property-1", "about": "A contemporary villa with a private pool, glass balconies and a landscaped garden." },
+    { "sample": true, "title": "Premium City Apartment", "location": "Noida", "type": "Apartment", "group": "residential", "status": "Rent", "beds": 3, "baths": 2, "area": "1,650 sq ft", "price": 65000, "image": "property-2", "about": "A bright apartment in a low-rise building with wide balconies and landscaped frontage." },
+    { "sample": true, "title": "Elegant Family House", "location": "New Delhi", "type": "House", "group": "residential", "status": "Sale", "beds": 5, "baths": 4, "area": "4,200 sq ft", "price": 28000000, "image": "property-3", "about": "A two-storey family house with a front lawn, patio seating and a double garage." }
+  ],
+  "priceRanges": [
+    { "label": "Buy: under ₹3 Cr", "status": "Sale", "min": 0, "max": 29999999 },
+    { "label": "Buy: ₹3 Cr to ₹5 Cr", "status": "Sale", "min": 30000000, "max": 50000000 },
+    { "label": "Buy: above ₹5 Cr", "status": "Sale", "min": 50000001, "max": 100000000000 },
+    { "label": "Rent: up to ₹1 Lakh a month", "status": "Rent", "min": 0, "max": 100000 }
+  ],
+  "reviews": [
+    { "sample": true, "name": "Client Name", "location": "City", "rating": 5, "image": "profile-1", "text": "The team listened to what we needed and made the whole process easy to follow." },
+    { "sample": true, "name": "Client Name", "location": "City", "rating": 5, "image": "profile-2", "text": "Responsive and patient. Every question we had received a clear answer." },
+    { "sample": true, "name": "Client Name", "location": "City", "rating": 5, "image": "profile-3", "text": "A smooth experience from the first visit to the final paperwork." }
+  ],
+  "posts": [
+    { "title": "Before you visit a property", "summary": "Set your priorities first.", "body": "Write down your budget, preferred areas and must-haves. Visit at different times of day to judge light, noise and traffic." },
+    { "title": "Documents worth checking", "summary": "Confirm the paperwork early.", "body": "Ask for title documents, approved plans, tax receipts and any applicable RERA registration. Have a qualified lawyer review them before you pay." },
+    { "title": "Renting with confidence", "summary": "Read the agreement closely.", "body": "Check the deposit, notice period, maintenance charges and repair duties. Record the condition of the home with dated photos when you move in." }
+  ]
+}
+</script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="js/main.js"></script>
+
+</body></html>
